@@ -20,6 +20,8 @@ unset($_SESSION['admin_error']);
 
 // Массив статусов для выпадающего списка
 $statuses = ['Новая', 'Идет обучение', 'Обучение завершено'];
+
+include '../includes/header.php';
 ?>
 <!DOCTYPE html>
 <html lang="ru">
@@ -463,3 +465,6 @@ $statuses = ['Новая', 'Идет обучение', 'Обучение зав
     </script>
 </body>
 </html>
+
+<script src="../js/notifications.js"></script>
+<?php include '../includes/footer.php'; ?>

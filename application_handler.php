@@ -5,10 +5,6 @@
 session_start();
 
 // Проверяем, авторизован ли пользователь
-if (!isset($_SESSION['user_id'])) {
-    header('Location: login.php');
-    exit();
-}
 
 // Подключаем функции для работы с заявками
 require_once 'php/application_functions.php';
